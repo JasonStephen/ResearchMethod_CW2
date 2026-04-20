@@ -1,0 +1,206 @@
+﻿Diagnosis,2020-21,2021-22,2022-23,2023-24,change_22_23_to_23_24,pct_change_22_23_to_23_24
+H25-H28 Disorders of lens (including cataracts),259428.0,515881.0,655319.0,747756.0,92437.0,14.105649309725493
+K55-K64 Other diseases of intestines,438506.0,587945.0,615059.0,651142.0,36083.0,5.866591660312262
+R50-R69 General symptoms & signs,396040.0,451600.0,464924.0,540068.0,75144.0,16.162641636052342
+M00-M25 Arthropathies,277064.0,460552.0,487516.0,528600.0,41084.0,8.427210594113834
+R10-R19 Symptoms & signs inv. the digestive system & abdomen,401736.0,497314.0,489034.0,518620.0,29586.0,6.049886101988819
+Z30-Z39 Health services in circumstances related to reproduction,482296.0,515672.0,487063.0,503123.0,16060.0,3.297314721093575
+"K20-K31 Diseases of oesophagus, stomach & duodenum",290099.0,424394.0,426875.0,447856.0,20981.0,4.91502196193265
+R00-R09 Symptoms & signs inv. the circulatory/respiratory system,374061.0,428677.0,389110.0,431519.0,42409.0,10.898974583022795
+"C81-C96 Malignant neoplasms of lymphoid, haematopoietic & rel. tiss.",333124.0,386290.0,408069.0,428822.0,20753.0,5.085659533069163
+K50-K52 Noninfective enteritis & colitis,259058.0,308528.0,327693.0,358063.0,30370.0,9.267820795683765
+D10-D36 Benign neoplasms,193355.0,292405.0,320199.0,351623.0,31424.0,9.813896982813812
+I30-I52 Other forms of heart disease,270430.0,323760.0,316262.0,342471.0,26209.0,8.287116378192765
+C15-C26 Malignant neoplasm of digestive organs,239709.0,287951.0,295461.0,305769.0,10308.0,3.4887853219206595
+J09-J18 Influenza & pneumonia,140802.0,189979.0,269482.0,294455.0,24973.0,9.267038243741696
+O60-O75 Complications of labour and delivery,312622.0,315885.0,293104.0,289650.0,-3454.0,-1.1784213112069435
+M40-M54 Dorsopathies,168849.0,255447.0,250836.0,271499.0,20663.0,8.23765328740691
+C50-C50 Malignant neoplasm of breast,201967.0,240790.0,256441.0,261890.0,5449.0,2.12485522985794
+"K80-K87 Disorders of gall bladder, biliary tract & pancreas",179679.0,217887.0,218459.0,239209.0,20750.0,9.498349804768859
+Z00-Z13 Examination and investigation,157097.0,215820.0,219087.0,237434.0,18347.0,8.374298794542808
+T80-T88 Complications of surgical & medical care nec.,158013.0,204761.0,211434.0,237207.0,25773.0,12.189619455716677
+M60-M79 Soft tissue disorders,145916.0,216741.0,217004.0,233859.0,16855.0,7.767137932941329
+N30-N39 Other diseases of the urinary system,179604.0,221203.0,215286.0,232212.0,16926.0,7.862099718513976
+I20-I25 Ischaemic heart diseases,205029.0,229895.0,218094.0,225279.0,7185.0,3.294451016534155
+J40-J47 Chronic lower respiratory diseases,124263.0,177395.0,187584.0,215822.0,28238.0,15.05352268850222
+E70-E90 Metabolic disorders,157934.0,192364.0,196655.0,213450.0,16795.0,8.540337138643817
+K40-K46 Hernia,112610.0,177397.0,192410.0,202498.0,10088.0,5.242970739566551
+"K00-K14 Diseases of oral cavity, salivary glands & jaws",107306.0,183396.0,196137.0,201673.0,5536.0,2.8225169141977293
+D50-D53 Nutritional anaemias,114947.0,160878.0,177946.0,196691.0,18745.0,10.534094612972474
+L00-L08 Infections of the skin and subcutaneous tissue,131555.0,156054.0,167933.0,189626.0,21693.0,12.917651682516244
+J20-J22 Other acute lower respiratory infections,55596.0,141084.0,161332.0,186224.0,24892.0,15.429053132670518
+"C76-C80 Malignant neoplasms of ill-defined, secondary and unspecified sites",151147.0,177117.0,180357.0,183920.0,3563.0,1.975526317248568
+C43-C44 Malignant neoplasms of skin,123000.0,147371.0,154916.0,176001.0,21085.0,13.61060187456428
+H30-H36 Disorders of choroid and retina,111074.0,134091.0,145290.0,149433.0,4143.0,2.851538302704935
+A00-A09 Intestinal infectious diseases,88870.0,128603.0,136169.0,142555.0,6386.0,4.689760518179615
+S00-S09 Injuries to the head,143555.0,150759.0,132265.0,138312.0,6047.0,4.571882206176993
+J00-J06 Acute upper respiratory infections,50735.0,113852.0,139201.0,134421.0,-4780.0,-3.4338833772745887
+G40-G47 Episodic and paroxysmal disorders,106085.0,125456.0,116215.0,131168.0,14953.0,12.866669534913738
+I80-I89 Diseases of veins & lymphatic system nec.,88321.0,112683.0,116173.0,130554.0,14381.0,12.378952080087457
+K90-K93 Other diseases of the digestive system,103887.0,124490.0,125771.0,125098.0,-673.0,-0.5350995062454779
+I60-I69 Cerebrovascular diseases,110123.0,115741.0,116074.0,121482.0,5408.0,4.659096783086651
+A30-A49 Other bacterial diseases,99875.0,115254.0,119228.0,121395.0,2167.0,1.8175260844768009
+C30-C39 Malignant neoplasms of respiratory & intrathoracic organs,93754.0,107182.0,111768.0,113875.0,2107.0,1.8851549638536969
+N17-N19 Renal failure,85272.0,100589.0,101013.0,111086.0,10073.0,9.971983804064823
+D37-D48 Neoplasms of uncertain or unknown behaviour,99716.0,107847.0,106356.0,110970.0,4614.0,4.338260182782354
+Z40-Z54 Persons encountering health services for specific care,78796.0,102147.0,103067.0,109019.0,5952.0,5.77488429856307
+M80-M94 Osteopathies and chondropathies,68087.0,91020.0,96729.0,108014.0,11285.0,11.666614975860394
+R25-R29 Symptoms & signs inv. the nervous & musculoskeletal sys.,102021.0,113647.0,103504.0,107450.0,3946.0,3.8124130468387696
+D60-D64 Aplastic and other anaemias,85014.0,103854.0,108577.0,107201.0,-1376.0,-1.2673033883787541
+L80-L99 Other disorders of the skin and subcutaneous tissue,59540.0,83209.0,92528.0,103575.0,11047.0,11.939088708282899
+C64-C68 Malignant neoplasms of urinary tract,75239.0,92858.0,93724.0,100824.0,7100.0,7.575434253766378
+J30-J39 Other diseases of upper respiratory tract,43219.0,76604.0,89246.0,99890.0,10644.0,11.926584944983528
+R30-R39 Symptoms & signs involving the urinary system,74093.0,94864.0,92753.0,96062.0,3309.0,3.5675395944066497
+N10-N16 Renal tubulo-interstitial diseases,67467.0,78415.0,80546.0,92769.0,12223.0,15.175179400590967
+S70-S79 Injuries to the hip & thigh,82624.0,86791.0,88352.0,88690.0,338.0,0.38256066642520825
+B25-B34 Other viral diseases,46898.0,98606.0,84854.0,87560.0,2706.0,3.1890070002592688
+N20-N23 Urolithiasis,66041.0,81866.0,79960.0,83631.0,3671.0,4.59104552276138
+S60-S69 Injuries to the wrist & hand,69554.0,82189.0,77200.0,81515.0,4315.0,5.589378238341968
+S80-S89 Injuries to the knee & lower leg,64750.0,79610.0,76829.0,78764.0,1935.0,2.5185802236134793
+"G50-G59 Nerve, nerve root and plexus disorders",41292.0,67007.0,69659.0,73891.0,4232.0,6.075309723079574
+T36-T50 Poisonings by drugs medicaments & biological substances,107861.0,95600.0,73884.0,71325.0,-2559.0,-3.4635374370635046
+R40-R46 Symptoms & signs inv. Cognition perception etc.,73296.0,76652.0,64421.0,69991.0,5570.0,8.646248893994194
+E10-E14 Diabetes Mellitus,54811.0,61663.0,61796.0,67694.0,5898.0,9.544307074891577
+G35-G37 Demyelinating diseases (incl Multiple Sclerosis) of the CNS.,47870.0,59667.0,63962.0,66389.0,2427.0,3.7944404490166033
+P20-P29 Respiratory and cardiovascular disorders specific to the perinatal period,59426.0,62686.0,61143.0,62546.0,1403.0,2.2946208069607317
+"I70-I79 Diseases of arteries, arterioles & capillaries",48595.0,57704.0,57480.0,62486.0,5006.0,8.70911621433542
+K70-K77 Diseases of liver,47994.0,56915.0,58105.0,61006.0,2901.0,4.992685655279236
+S50-S59 Injuries to the elbow & forearm,58043.0,64429.0,59536.0,58701.0,-835.0,-1.402512765385649
+D55-D59 Haemolytic anaemias,46731.0,50843.0,55238.0,56389.0,1151.0,2.0837104891560156
+P05-P08 Disorders related to length of gestation and fetal growth,56702.0,57649.0,55580.0,54424.0,-1156.0,-2.079884850665707
+R90-R94 Abnormal findings on diagnostic imaging/function studies,34656.0,45237.0,47801.0,53899.0,6098.0,12.757055291730298
+P50-P61 Haemorrhagic and haematological disorders of fetus and newborn,45525.0,49014.0,49691.0,53636.0,3945.0,7.939063411885453
+L60-L75 Disorders of skin appendages,26373.0,41303.0,47526.0,51523.0,3997.0,8.410133400664899
+"H00-H06 Disorders of eyelid, lacrimal system and orbit",25824.0,43824.0,48870.0,50937.0,2067.0,4.229588704726826
+K35-K38 Diseases of appendix,46691.0,48911.0,46132.0,50597.0,4465.0,9.678747940691927
+U00-U49 Provisional assignment of new diseases of uncertain etiology,253696.0,151649.0,104144.0,50570.0,-53574.0,-51.44223383008143
+"O10-O16 Oedema, proteinuria and hypertensive disorders in pregnancy, childbirth and the puerperium",34682.0,37769.0,40359.0,47761.0,7402.0,18.340394955276395
+I10-I15 Hypertensive diseases,26445.0,35806.0,37688.0,47086.0,9398.0,24.936319252812567
+S40-S49 Injuries to the shoulder & upper arm,40959.0,46308.0,43539.0,45222.0,1683.0,3.865499896644388
+I26-I28 Pulmonary heart disease & diseases of pulmonary circulation,39462.0,43979.0,43081.0,44394.0,1313.0,3.047747266776537
+"S30-S39 Injuries to abdomen, lower back, lumbar spine & pelvis",36357.0,40961.0,39841.0,42461.0,2620.0,6.57614015712457
+F10-F19 Mental and behavioural disorders due to psychoactive subst.,47277.0,44985.0,38708.0,42115.0,3407.0,8.80179807791671
+R20-R23 Symptoms & signs inv. the skin & subcutaneous tissue,31132.0,35849.0,35691.0,40565.0,4874.0,13.656103779664342
+"F00-F09 Organic, including symptomatic, mental disorders",36833.0,37552.0,35637.0,38546.0,2909.0,8.16286443864523
+J90-J94 Other diseases of pleura,29797.0,34382.0,35131.0,37253.0,2122.0,6.0402493524237855
+"R70-R79 Abnormal findings on examination of blood, without diagnosis",20843.0,25413.0,29887.0,37237.0,7350.0,24.59263224813464
+S20-S29 Injuries to the thorax,27156.0,32352.0,33040.0,36784.0,3744.0,11.331719128329299
+D00-D09 In situ neoplasms,22889.0,31992.0,33153.0,36096.0,2943.0,8.877024703646729
+G60-G64 Polyneuropathies and other disorders of the peripheral nervous system,27645.0,31964.0,33411.0,35753.0,2342.0,7.009667474783754
+H65-H75 Diseases of middle ear and mastoid,14260.0,26184.0,32188.0,35333.0,3145.0,9.770722008201814
+E20-E35 Disorders of other endocrine glands,22807.0,30865.0,31825.0,34006.0,2181.0,6.853102906520031
+O85-O92 Complications predominantly related to the puerperium,23676.0,26212.0,28367.0,33972.0,5605.0,19.75887474882786
+M30-M36 Systemic connective tissue disorders,23673.0,29194.0,30296.0,32879.0,2583.0,8.525878003696857
+"D65-D69 Coagulation defects, purpura and other haemorrhagic conditions",23878.0,28580.0,29139.0,31875.0,2736.0,9.389478019149593
+C97-C97 Malignant neoplasms of independent (primary) multiple sites,18576.0,24433.0,27962.0,31866.0,3904.0,13.961805307202631
+J60-J70 Lung diseases due to external agents,20712.0,28157.0,28595.0,31293.0,2698.0,9.435215946843854
+J95-J99 Other diseases of the respiratory system,18801.0,25180.0,26638.0,29079.0,2441.0,9.163600870936255
+C00-C14 Malignant neoplasm of lip-oral cavity and pharynx,21929.0,25655.0,27675.0,27951.0,276.0,0.997289972899729
+D80-D89 Certain disorders involving the immune mechanism,26011.0,25515.0,25192.0,27920.0,2728.0,10.828834550651
+H40-H42 Glaucoma,17087.0,21784.0,22988.0,26849.0,3861.0,16.79571950582913
+D70-D77 Other diseases of blood and blood-forming organs,21662.0,24047.0,24182.0,26175.0,1993.0,8.241667355884543
+G90-G99 Other diseases & disorders of the nervous syst.,20304.0,24111.0,24789.0,25789.0,1000.0,4.034047359716003
+C45-C49 Malignant neoplasms of mesothelial and soft tissue,19981.0,23470.0,23616.0,23916.0,300.0,1.2703252032520325
+"C69-C72 Malignant neoplasms of eye, brain & other parts of CNS",20232.0,21758.0,21938.0,22846.0,908.0,4.138937004284802
+Z20-Z29 Potential health hazards related to communicable diseases,12656.0,15901.0,18258.0,21247.0,2989.0,16.370905904261146
+P90-P96 Other disorders originating in the perinatal period,21114.0,21193.0,20100.0,20936.0,836.0,4.159203980099503
+Q20-Q28 Congenital malformations of the circulatory system,15359.0,18733.0,19265.0,20696.0,1431.0,7.427978198806125
+J80-J84 Other respiratory diseases principally affecting the interstitium,12755.0,18297.0,18345.0,20362.0,2017.0,10.994821477241755
+"F40-F48 Neurotic, stress-related and somatoform disorders",19198.0,20418.0,17684.0,19558.0,1874.0,10.597149966071024
+T66-T78 Other and unspecified effects of external causes,16567.0,17066.0,16348.0,19395.0,3047.0,18.638365549302666
+T15-T19 Effects of foreign body entering through natural orifice,17441.0,18568.0,17225.0,19195.0,1970.0,11.436865021770682
+E00-E07 Disorders of thyroid gland,12348.0,15803.0,16653.0,18577.0,1924.0,11.553473848555816
+Z70-Z76 Persons encountering health services in other circs.,12871.0,16375.0,16314.0,18376.0,2062.0,12.639450778472478
+O80-O84 Delivery,24449.0,23281.0,20374.0,18172.0,-2202.0,-10.807892411897518
+N60-N64 Disorders of breast,12050.0,15017.0,16339.0,17801.0,1462.0,8.947916029132749
+L55-L59 Radiation-related disorders of the skin and subcutaneous tissue,10258.0,13743.0,14662.0,16667.0,2005.0,13.674805619969991
+"H15-H22 Disorders of sclera, cornea, iris and ciliary body",9283.0,14080.0,14289.0,16640.0,2351.0,16.453215760375116
+L20-L30 Dermatitis and eczema,10482.0,12927.0,13386.0,16195.0,2809.0,20.98461078738981
+Q65-Q79 Congenital malformations and deformations of the musculoskeletal system,11738.0,16030.0,15998.0,16140.0,142.0,0.8876109513689211
+B00-B09 Viral infections characterized by skin & mucous mem. lesns.,8283.0,12609.0,15856.0,16097.0,241.0,1.5199293642785066
+S90-S99 Injuries to the ankle & foot,15350.0,16126.0,14713.0,15954.0,1241.0,8.434717596683205
+H60-H62 Diseases of external ear,8481.0,12093.0,13750.0,15036.0,1286.0,9.352727272727272
+Q50-Q56 Congenital malformations of genital organs,8654.0,13969.0,14400.0,14712.0,312.0,2.166666666666667
+P35-P39 Infections specific to the perinatal period,14704.0,14784.0,14397.0,14629.0,232.0,1.6114468292005277
+E15-E16 Other disorders of glucose regulation and pancreatic internal secretion,13044.0,14781.0,13538.0,14275.0,737.0,5.443935588713251
+E50-E64 Other nutritional deficiencies,6525.0,9718.0,11499.0,14262.0,2763.0,24.028176363162014
+"H49-H52 Disorders of ocular muscles, binocular movement, accommodation and refraction",6798.0,12638.0,13678.0,14006.0,328.0,2.398011405176195
+G20-G26 Extrapyramidal & movement disorders (incl. Parkinsonism).,11097.0,13599.0,12714.0,13633.0,919.0,7.22825232027686
+"F20-F29 Schizophrenia, schizotypal and delusional disorders",18487.0,17362.0,14696.0,13567.0,-1129.0,-7.6823625476320085
+H80-H83 Diseases of inner ear,10959.0,12442.0,10780.0,13300.0,2520.0,23.376623376623375
+I05-I09 Chronic rheumatic heart diseases,8085.0,11279.0,11810.0,13133.0,1323.0,11.202370872142252
+G80-G83 Cerebral palsy & other paralytic syndromes,10356.0,13437.0,13434.0,12673.0,-761.0,-5.664731278844722
+C73-C75 Malignant neoplasms of thyroid and other endocrine glands,8800.0,10664.0,11337.0,12403.0,1066.0,9.40284025756373
+Q38-Q45 Other congenital malformations of the digestive system,9051.0,11483.0,11172.0,11808.0,636.0,5.692803437164339
+B99-B99 Other infectious and parasitic diseases,5044.0,7835.0,9009.0,11652.0,2643.0,29.337329337329336
+P80-P83 Conditions involving the integument and temperature regulation of fetus and newborn,10348.0,10601.0,10687.0,11506.0,819.0,7.663516421820904
+N00-N08 Glomerular diseases,7727.0,10079.0,10465.0,11321.0,856.0,8.179646440516006
+F30-F39 Mood [affective] disorders,16209.0,15498.0,12772.0,11309.0,-1463.0,-11.454744754149703
+M95-M99 Other disorders of the musculoskeletal system & conn. tiss.,8151.0,10331.0,10942.0,11028.0,86.0,0.7859623469201243
+L50-L54 Urticaria and erythems,8246.0,9511.0,9508.0,10924.0,1416.0,14.892721918384519
+T20-T32 Burns and corrosions,10395.0,10717.0,10572.0,10886.0,314.0,2.9701097237987137
+Z80-Z99 Persons with potential health hazards related to family,7245.0,8374.0,8689.0,10453.0,1764.0,20.301530670963285
+"Q10-Q18 Congenital malformations of eye, ear, face and neck",3309.0,5607.0,7364.0,10340.0,2976.0,40.41281912004345
+H90-H95 Other disorders of ear,5448.0,8868.0,9643.0,10120.0,477.0,4.946593383801721
+E65-E68 Obesity and other hyperalimentation,4095.0,7935.0,8970.0,9834.0,864.0,9.63210702341137
+S10-S19 Injuries to the neck,8608.0,9559.0,9269.0,9633.0,364.0,3.9270687237026647
+G70-G73 Diseases of myoneural junction and muscle,6696.0,7939.0,8751.0,9083.0,332.0,3.7938521311850075
+B35-B49 Mycoses,5982.0,8128.0,8446.0,8948.0,502.0,5.943641960691451
+L40-L45 Papulosquamous disorders (including Psoriasis),6854.0,8054.0,8588.0,8827.0,239.0,2.782952957615277
+K65-K67 Diseases of peritoneum,6902.0,8366.0,8346.0,8706.0,360.0,4.313443565780014
+P10-P15 Birth trauma,9009.0,8393.0,7646.0,8334.0,688.0,8.998168977243003
+Q80-Q89 Other congenital malformations,4587.0,6654.0,7273.0,8081.0,808.0,11.109583390622852
+H53-H54 Visual disturbances and blindness,6791.0,7560.0,6904.0,8019.0,1115.0,16.15005793742758
+H43-H45 Disorders of vitreous body and globe,5041.0,6591.0,7128.0,7994.0,866.0,12.149270482603816
+G00-G09 Inflammatory diseases of the central nervous system,5413.0,6788.0,7613.0,7935.0,322.0,4.229607250755287
+R47-R49 Symptoms & signs inv. speech & voice,7028.0,7877.0,6945.0,7517.0,572.0,8.236141108711303
+C40-C41 Malignant neoplasm of bone and articular cartilage,7575.0,7343.0,7539.0,7425.0,-114.0,-1.5121368881814563
+P70-P74 Transitory endocrine and metabolic disorders specific to fetus and newborn,6586.0,6988.0,6909.0,7395.0,486.0,7.034303082935302
+N25-N29 Other disorders of kidney & ureter,5178.0,6434.0,6473.0,7048.0,575.0,8.883052680364592
+H55-H59 Other disorders of eye and adnexa,4887.0,6631.0,6765.0,6558.0,-207.0,-3.0598669623059864
+I95-I99 Other & unspecified disorders of the circulatory system,3427.0,5645.0,5894.0,6449.0,555.0,9.416355615880557
+H10-H13 Disorders of conjunctiva (including conjunctivitis),2870.0,5023.0,5967.0,6235.0,268.0,4.491369197251551
+F60-F69 Disorders of adult personality and behaviour,7196.0,7676.0,6603.0,5872.0,-731.0,-11.070725427835832
+G10-G14 Systemic atrophies primarily affecting the central nervous system,4050.0,5514.0,5635.0,5812.0,177.0,3.1410825199645074
+G30-G32 Other degenerative diseases (incl. Alzheimer).,5778.0,5983.0,5648.0,5802.0,154.0,2.726628895184136
+T51-T65 Tox. effcts. of substnces. chiefly non-medicinal as to source,6774.0,5868.0,5420.0,5523.0,103.0,1.900369003690037
+F50-F59 Behavioural syndromes associated with physiological disturbances and physical factors,5200.0,6279.0,5270.0,5346.0,76.0,1.4421252371916509
+J85-J86 Suppurative and necrotic conditions of lower respiratory tract,3428.0,4157.0,5222.0,5231.0,9.0,0.17234775947912676
+Q60-Q64 Congenital malformations of the urinary system,4017.0,4930.0,4659.0,4774.0,115.0,2.4683408456750375
+H46-H48 Disorders of optic nerve and visual pathways,3260.0,4213.0,4263.0,4244.0,-19.0,-0.4456955195871452
+P75-P78 Digestive system disorders of fetus and newborn,4795.0,4365.0,4185.0,4125.0,-60.0,-1.4336917562724014
+T79-T79 Certain early complications of trauma,2864.0,3408.0,3991.0,4086.0,95.0,2.38035580055124
+Q00-Q07 Congenital malformations of the nervous system,3216.0,3956.0,3921.0,4075.0,154.0,3.9275694975771485
+T00-T07 Injuries involving multiple body regions,3939.0,4188.0,3808.0,3892.0,84.0,2.2058823529411766
+N99 Other disorders of the genitourinary system,3041.0,3721.0,3343.0,3674.0,331.0,9.901286269817529
+A80-A89 Viral infections of the central nervous system,1474.0,2277.0,2998.0,3446.0,448.0,14.94329553035357
+"R83-R89 Abnormal findings on examination of other body fluids, substances and tissues, without diagnosis",1491.0,2146.0,2524.0,3024.0,500.0,19.809825673534075
+Q30-Q34 Congenital malformations of the respiratory system,2685.0,3042.0,2859.0,2968.0,109.0,3.8125218607904863
+Q35-Q37 Cleft lip and cleft palate,1841.0,2527.0,2624.0,2630.0,6.0,0.22865853658536583
+F80-F89 Disorders of psychological development,1847.0,2516.0,2589.0,2621.0,32.0,1.2359984550019312
+A15-A19 Tuberculosis,1700.0,2124.0,2199.0,2600.0,401.0,18.23556161891769
+B15-B19 Viral hepatitis,1503.0,1834.0,2495.0,2587.0,92.0,3.6873747494989977
+B50-B64 Protozoal diseases,808.0,1489.0,2157.0,2565.0,408.0,18.915159944367176
+L10-L14 Bullous disorders,1584.0,2134.0,2214.0,2540.0,326.0,14.724480578139115
+A50-A64 Infections with a predominantly sexual mode of transmission,1586.0,2068.0,2315.0,2475.0,160.0,6.911447084233262
+B20-B24 Human immunodeficiency virus [HIV] disease,1257.0,1463.0,1563.0,1516.0,-47.0,-3.0070377479206654
+"Q90-Q99 Chromosomal abnormalities, not elsewhere classified",1039.0,1268.0,1259.0,1393.0,134.0,10.643367752184272
+"R80-R82 Abnormal findings on examination of urine, without diagnosis",898.0,1108.0,1120.0,1367.0,247.0,22.053571428571427
+T08-T14 Injuries to unspecified part of trunk limb or body,1181.0,1237.0,1070.0,1169.0,99.0,9.25233644859813
+F90-F98 Behavioural and emotional disorders with onset usually occurring in childhood and adolescence,1465.0,1330.0,1001.0,1157.0,156.0,15.584415584415584
+E40-E46 Malnutrition,792.0,887.0,784.0,863.0,79.0,10.076530612244898
+Z55-Z65 Potential health hazards reltd. to socioeconomic & psychosoc.l,678.0,744.0,740.0,826.0,86.0,11.621621621621623
+B65-B83 Helminthiases,532.0,627.0,663.0,674.0,11.0,1.6591251885369533
+A65-A69 Other spirochaetal diseases,352.0,388.0,419.0,533.0,114.0,27.20763723150358
+"B85-B89 Pediculosis, acariasis and other infestations",209.0,219.0,300.0,463.0,163.0,54.333333333333336
+A92-A99 Arthropod-borne viral fevers & viral haemorrhagic fevers,9.0,71.0,218.0,383.0,165.0,75.68807339449542
+F99-F99 Unspecified mental disorder,618.0,419.0,338.0,273.0,-65.0,-19.230769230769234
+F70-F79 Mental retardation,278.0,377.0,265.0,247.0,-18.0,-6.7924528301886795
+A20-A28 Certain zoonotic bacterial diseases,115.0,114.0,160.0,201.0,41.0,25.624999999999996
+"P00-P04 Fetus and newborn affected by maternal factors and by complications of pregnancy, labour and delivery",243.0,191.0,162.0,166.0,4.0,2.4691358024691357
+I00-I02 Acute rheumatic fever,54.0,64.0,65.0,90.0,25.0,38.46153846153847
+A70-A74 Other diseases caused by chlamydiae,35.0,47.0,57.0,56.0,-1.0,-1.7543859649122806
+T33-T35 Frostbite,34.0,26.0,60.0,48.0,-12.0,-20.0
+A75-A79 Rickettsioses,5.0,8.0,27.0,37.0,10.0,37.03703703703704
+"B95-B98 Bacterial, viral and other infectious agents",7.0,5.0,16.0,8.0,-8.0,-50.0
+R95-R99 Ill-defined & unknown causes of mortality,3.0,4.0,2.0,7.0,5.0,250.0
